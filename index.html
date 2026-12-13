@@ -42,7 +42,7 @@ nav a:hover{color:var(--ink)}
 @media(max-width:860px){.hg{grid-template-columns:minmax(0,1fr)}nav div{display:none}}
 </style>
 <header class="hero">
- <nav><div class="w"><b>Mariane Biselli</b><div><a href="#cases">Cases</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></div></div></nav>
+ <nav><div class="w"><b>Mariane Biselli</b><div><a href="#galeria">Trabalhos</a><a href="#cases">Cases</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></div></div></nav>
  <div class="w hg">
   <div>
    <span class="st">Comunicação · Marketing B2B · Eventos</span>
@@ -82,6 +82,36 @@ nav a:hover{color:var(--ink)}
   </div>
  </div>
 </header>
+
+<style>
+#galeria{padding:72px 0 8px}
+.gh{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:24px}
+.gh h2{font-size:clamp(30px,3.8vw,44px)}
+.gh p{color:var(--mute);margin:6px 0 0;max-width:52ch}
+.nav{display:flex;gap:10px}
+.nav button{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--ink);font-size:20px;cursor:pointer}
+.nav button:hover{border-color:var(--sky);color:var(--sky)}
+.nav button:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+.track{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:20px;padding:4px 20px 20px;scrollbar-width:none;max-width:1240px;margin:0 auto}
+.track::-webkit-scrollbar{display:none}
+.sl{flex:none;scroll-snap-align:start;margin:0;display:flex;flex-direction:column}
+.sl .m{height:min(520px,62vh);border-radius:16px;overflow:hidden;background:var(--card);box-shadow:0 18px 40px rgba(16,34,58,.12);border:1px solid var(--line)}
+.sl img,.sl video{height:100%;width:auto;display:block}
+.sl figcaption{margin-top:12px;font-size:15px;width:0;min-width:100%}
+.sl figcaption b{display:block;font-family:Outfit,Inter,sans-serif;font-weight:600;font-size:17px}
+.sl figcaption span{color:var(--mute)}
+.dots{display:flex;justify-content:center;gap:8px;margin-top:4px}
+.dots i{width:8px;height:8px;border-radius:50%;background:var(--line)}
+.dots i.on{background:var(--sky);width:22px;border-radius:4px}
+</style>
+<section id="galeria">
+ <div class="w gh">
+  <div><h2>Trabalhos em destaque</h2><p>Peças de lançamento, eventos e e-mails que criei para a WiseOffices.</p></div>
+  <div class="nav"><button id="prev" aria-label="Anterior">←</button><button id="next" aria-label="Próximo">→</button></div>
+ </div>
+ <div class="track" id="track"></div>
+ <div class="dots" id="dots"></div>
+</section>
 
 <style>
 #cases{padding:72px 0 40px}
@@ -151,6 +181,26 @@ nav a:hover{color:var(--ink)}
 <script>
 {
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const gal=[
+ {v:'assets/mcp.mp4',p:'assets/mcp-poster.jpg',w:9,h:16,t:'Vídeo de lançamento do MCP',d:'Vídeo vertical para redes sociais apresentando a integração da WiseOffices com assistentes de IA.'},
+ {i:'assets/hsm.jpg',w:4,h:5,t:'Post para o HSM+ 2026',d:'Anúncio da participação da WiseOffices no evento, com os parceiros COW Coworking e Axis.'},
+ {i:'assets/banner-mentes.jpg',w:3,h:4,t:'Banner do Mentes de Facilities',d:'Banner de boas-vindas de 90 × 120 cm para a visita técnica no Auri Faria Lima.'},
+ {i:'assets/email-release.jpg',w:760,h:861,t:'E-mail de release notes',d:'E-mail para clientes com as novidades do produto, explicadas passo a passo.'}
+];
+const tr=document.getElementById('track'),dt=document.getElementById('dots');
+tr.innerHTML=gal.map(g=>`<figure class="sl"><div class="m" style="aspect-ratio:${g.w}/${g.h}">${g.v?`<video src="${esc(g.v)}" poster="${esc(g.p)}" muted loop playsinline autoplay controls preload="metadata"></video>`:`<img src="${esc(g.i)}" alt="${esc(g.t)}" loading="lazy">`}</div><figcaption><b>${esc(g.t)}</b><span>${esc(g.d)}</span></figcaption></figure>`).join('');
+dt.innerHTML=gal.map(()=>'<i></i>').join('');
+const items=[...tr.children];let cur=0,hold=false;
+const go=n=>{cur=(n+items.length)%items.length;tr.scrollTo({left:items[cur].offsetLeft-tr.offsetLeft-20,behavior:'smooth'})};
+const mark=()=>{let best=0,bd=1e9;items.forEach((el,k)=>{const d=Math.abs(el.offsetLeft-tr.offsetLeft-20-tr.scrollLeft);if(d<bd){bd=d;best=k}});cur=best;[...dt.children].forEach((d,k)=>d.classList.toggle('on',k===cur))};
+tr.addEventListener('scroll',()=>requestAnimationFrame(mark));mark();
+document.getElementById('prev').onclick=()=>go(cur-1);
+document.getElementById('next').onclick=()=>go(cur+1);
+tr.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(cur+1);if(e.key==='ArrowLeft')go(cur-1)});
+tr.tabIndex=0;
+['pointerenter','touchstart','focusin'].forEach(ev=>tr.addEventListener(ev,()=>hold=true,{passive:true}));
+['pointerleave'].forEach(ev=>tr.addEventListener(ev,()=>hold=false));
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches)setInterval(()=>{if(!hold&&!document.hidden)go(cur+1)},4500);
 const tl=[['Abrafac','evento'],['InfraFM','evento'],['SP Innovation Week','evento'],['SP2B','evento'],['Mentes em Movimento #02','evento próprio'],['WiseTicket','lançamento',1],['MCP WiseOffices','lançamento',1]];
 document.getElementById('tl').innerHTML=tl.map(t=>`<li>${esc(t[0])}<em class="${t[2]?'p':''}">${esc(t[1])}</em></li>`).join('');
 const cases=[
@@ -178,7 +228,7 @@ const cases=[
   ctx:'Lançamento em andamento da integração da WiseOffices com assistentes de inteligência artificial.',
   fiz:['Comunicação de lançamento do produto','Materiais de apresentação e vídeo de demonstração'],
   res:'Projeto em andamento, em 2026.',
-  link:'https://drive.google.com/file/d/1-ubdzNa-2LmbBO4WQJvKiSwR_uJOgcE4/view',lt:'Ver vídeo de demonstração'}
+  link:'#galeria',lt:'Ver vídeo na galeria'}
 ];
 document.getElementById('list').innerHTML=cases.map(c=>`<article class="case${c.big?' big':''}">
  <span class="tg">${esc(c.tag)}</span><h3>${esc(c.t)}</h3><p>${esc(c.ctx)}</p>
