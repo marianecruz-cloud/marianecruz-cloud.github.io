@@ -117,7 +117,7 @@ nav .w{display:flex;justify-content:space-between;align-items:center;min-height:
   <div class="g3">
    <a href="#trabalhos" data-sub="0"><div class="t" style="background:#e4f9ee"><img src="assets/vinheta-wiseticket.jpg" alt="Vinheta do WiseTicket" loading="lazy"></div><b>Lançamentos</b><small>Vídeo, vinheta e materiais de venda</small></a>
    <a href="#trabalhos" data-sub="2"><div class="t"><img src="assets/motion-checkin-qr.jpg" alt="Motion de check-in por QR Code" loading="lazy"></div><b>E-mails e motion</b><small>42% de abertura nos e-mails</small></a>
-   <a href="#trabalhos" data-sub="1"><div class="t"><img src="assets/hsm.jpg" alt="Post para o HSM+ 2026" loading="lazy"></div><b>Eventos</b><small>1.931 leads em 3 eventos</small></a>
+   <a href="#trabalhos" data-sub="3"><div class="t"><img src="assets/hsm.jpg" alt="Post para o HSM+ 2026" loading="lazy"></div><b>Eventos</b><small>1.931 leads em 3 eventos</small></a>
   </div>
  </div>
 </div></section>
@@ -135,6 +135,26 @@ nav .w{display:flex;justify-content:space-between;align-items:center;min-height:
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
 .tags span{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14.5px}
 @media(max-width:820px){.ab{grid-template-columns:minmax(0,1fr);gap:36px}}
+.faz{margin-top:80px}
+.fz1{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:30px}
+.fz2{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:18px}
+.fc{border:1.5px solid var(--line);border-radius:22px;padding:24px}
+.fc h3{font-size:21px;margin-bottom:8px}
+.fc p{margin:0;color:var(--mute);font-size:15.5px}
+.fc.top{background:linear-gradient(150deg,#f1ecff,#e2f8f1);border:0;padding:30px}
+.fc.top h3{font-size:clamp(24px,2.6vw,30px)}
+.love{display:inline-block;font-size:12.5px;font-weight:600;color:var(--pink);background:#fff;border-radius:999px;padding:4px 10px;margin-bottom:14px}
+.love::before{content:"♥ "}
+.tg{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
+.tg span{background:#fff;border-radius:999px;padding:4px 11px;font-size:13px}
+.ia{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;align-items:center;margin-top:18px;background:var(--pink);color:#fff;border-radius:26px;padding:clamp(26px,4vw,44px)}
+.ia h3{font-size:clamp(26px,3vw,36px);margin:10px 0}
+.ia p{margin:0;opacity:.9}
+.ia .eyebrow::before{background:#fff}
+.ia ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.ia li{background:rgba(255,255,255,.14);border-radius:14px;padding:12px 16px;font-size:15.5px}
+.ia li::before{content:"✦ ";color:#b8efe3}
+@media(max-width:820px){.fz1,.fz2,.ia{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="page" id="sobre"><div class="w ab">
  <div>
@@ -148,6 +168,23 @@ nav .w{display:flex;justify-content:space-between;align-items:center;min-height:
   <div><strong>42%</strong><span>de abertura nos e-mails para clientes</span></div>
   <div><strong>~1 mil</strong><span>visualizações por motion</span></div>
   <div><strong>3</strong><span>idiomas: português, inglês e espanhol</span></div>
+ </div>
+</div>
+<div class="w faz">
+ <span class="eyebrow">O que eu faço</span>
+ <h2 class="big" style="font-size:clamp(28px,3.6vw,42px)">Cinco frentes que <span class="it">se conversam</span></h2>
+ <div class="fz1">
+  <div class="fc top"><span class="love">O que mais gosto</span><h3>Eventos</h3><p>Do planejamento ao pós-evento: fornecedores, peças, apresentações e geração de leads.</p><div class="tg"><span>Feiras do setor</span><span>Evento próprio</span><span>Fornecedores</span></div></div>
+  <div class="fc top"><span class="love">O que mais gosto</span><h3>Lançamentos e campanhas</h3><p>Do briefing à entrega: planejamento, conteúdo, ponte com a agência e materiais de lançamento.</p><div class="tg"><span>Lançamento de produto</span><span>Agência</span><span>Cronograma</span></div></div>
+ </div>
+ <div class="fz2">
+  <div class="fc"><h3>Comunicação e vendas</h3><p>Apresentações, e-mails e materiais que apoiam o time comercial.</p></div>
+  <div class="fc"><h3>Dados e resultados</h3><p>Leitura de números para decidir onde investir.</p></div>
+  <div class="fc"><h3>Conteúdo e redes</h3><p>Planejamento, posts, vídeos e motions.</p></div>
+ </div>
+ <div class="ia">
+  <div><span class="eyebrow" style="color:#fff">Meu diferencial</span><h3>IA e automações no <span class="it" style="color:#b8efe3">dia a dia</span></h3><p>Uso inteligência artificial e automações no trabalho para entregar mais rápido, sem perder qualidade.</p></div>
+  <ul><li>Textos, roteiros e briefings em menos tempo</li><li>Processos repetitivos automatizados</li><li>Mais tempo para estratégia e criação</li></ul>
  </div>
 </div></section>
 
@@ -218,14 +255,56 @@ nav .w{display:flex;justify-content:space-between;align-items:center;min-height:
 .kase .r{background:var(--peach);font-weight:600}
 .kase .r small{color:#0f6b5c}
 @media(max-width:760px){.kase{grid-template-columns:minmax(0,1fr)}}
+.cnav{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin:28px 0 36px}
+.cnav .sub{margin:0}
+.arr{display:flex;gap:8px}
+.arr button{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--line);background:#fff;font-size:18px;cursor:pointer}
+.arr button:hover{border-color:var(--pink);color:var(--pink)}
+.cs{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;align-items:start;animation:in .45s ease}
+.stage{position:relative;border-radius:28px;padding:clamp(22px,4vw,44px);display:grid;place-items:center;min-height:420px;overflow:hidden}
+.stage.lil{background:linear-gradient(150deg,#efe9ff,#e3f8f2)}
+.stage.aq{background:linear-gradient(150deg,#dff7f0,#f1ecff)}
+.slides{width:100%;display:grid;place-items:center}
+.slide{display:none;width:100%;animation:in .4s ease}
+.slide.on{display:grid;place-items:center}
+.fr-phone{width:min(260px,62%);border-radius:36px;padding:9px;background:#fff;box-shadow:0 30px 60px rgba(122,90,248,.28)}
+.fr-phone video{display:block;width:100%;border-radius:28px}
+.fr-web{width:100%;border-radius:14px;background:#fff;box-shadow:0 26px 54px rgba(23,22,31,.16);overflow:hidden}
+.fr-web .bar{display:flex;gap:6px;padding:10px 12px;border-bottom:1px solid #eee}
+.fr-web .bar i{width:9px;height:9px;border-radius:50%;background:#e4e1ec}
+.fr-web img,.fr-web video{display:block;width:100%}
+.fr-plain{max-width:min(380px,100%);border-radius:14px;overflow:hidden;box-shadow:0 26px 54px rgba(23,22,31,.18)}
+.fr-plain img,.fr-plain video{display:block;width:100%}
+.fr-mail{width:min(420px,100%);border-radius:16px;background:#fff;box-shadow:0 26px 54px rgba(23,22,31,.16);overflow:hidden}
+.fr-mail .hd{padding:12px 16px;border-bottom:1px solid #eee;font-size:13px;color:var(--mute)}
+.fr-mail .hd b{display:block;color:var(--ink);font-size:14px}
+.fr-mail img{display:block;width:100%;max-height:420px;object-fit:cover;object-position:top}
+.dots{display:flex;gap:8px;justify-content:center;margin-top:18px;flex-wrap:wrap}
+.dots button{min-height:36px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:#fff;font:inherit;font-size:13.5px;cursor:pointer;color:var(--mute)}
+.dots button.on{border-color:var(--pink);color:var(--pink);font-weight:600}
+.badge{position:absolute;left:18px;bottom:18px;z-index:1;background:#fff;border-radius:999px;padding:6px 12px;font-size:13px;font-weight:600;box-shadow:0 6px 16px rgba(23,22,31,.1)}
+.badge b{color:var(--pink)}
+.tx small.k{font-size:14px;color:var(--mute)}
+.tx h3{font-size:clamp(28px,3.4vw,40px);margin:8px 0 14px}
+.tx .ctx{color:var(--mute);margin:0 0 22px}
+.rows{display:grid;gap:4px;margin-bottom:22px}
+.rows div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;padding:14px 0;border-top:1px solid var(--line);font-size:15.5px;line-height:1.45}
+.rows small{font-size:13px;font-weight:600;color:var(--pink);padding-top:2px}
+.rows .r{background:var(--peach);border-radius:14px;border:0;padding:14px 16px;font-weight:600;margin-top:6px}
+.rows .r small{color:#0f6b5c}
+.sk2{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.sk2 span{border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:13.5px}
+.more{font-weight:600;color:var(--pink);text-decoration:none}
+.more:hover{text-decoration:underline}
+@media(max-width:880px){.cs{grid-template-columns:minmax(0,1fr);gap:28px}.stage{min-height:0}.rows div{grid-template-columns:minmax(0,1fr);gap:2px}}
 .evs{display:flex;flex-wrap:wrap;gap:8px;margin:-10px 0 28px}
 .evs span{background:var(--soft);border-radius:999px;padding:6px 14px;font-size:14.5px}
 </style>
 <section class="page" id="trabalhos"><div class="w">
  <span class="eyebrow">Trabalhos</span>
  <h2 class="big">Cases e <span class="it">resultados</span></h2>
- <div class="sub" id="sub" role="tablist"></div>
- <div id="panes"></div>
+ <div class="cnav"><div class="sub" id="sub" role="tablist"></div><div class="arr"><button id="cp" aria-label="Case anterior">←</button><button id="cn" aria-label="Próximo case">→</button></div></div>
+ <div id="case"></div>
 </div></section>
 
 <style>
@@ -257,23 +336,63 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const vid=(f,p,still)=>`<video ${still?'data-still ':''}src="assets/${esc(f)}.mp4" poster="assets/${esc(p||f)}.jpg" muted loop playsinline preload="metadata"></video>${still?'<span class="pl">▶</span>':''}`;
 const card=(media,t,d,cls='')=>`<figure class="c ${cls}"><div class="m">${media}</div><figcaption><b>${esc(t)}</b><span>${esc(d)}</span></figcaption></figure>`;
 const img=(f,a)=>`<img src="assets/${esc(f)}" alt="${esc(a)}" loading="lazy">`;
-const P=[
- {n:'Lançamentos',k:['Explicar uma integração com IA para gestores que não são técnicos.','Conceito, roteiro e layout do vídeo de lançamento, pensados desde o começo.','Lançamento do MCP da WiseOffices em dezembro de 2026.'],
-  html:`<div class="g">${card(vid('mcp','mcp-poster'),'MCP da WiseOffices','Vídeo de lançamento da integração com IA','ph2')}${card(img('vinheta-wiseticket.jpg','Vinheta do WiseTicket'),'Vinheta do WiseTicket','Abertura em motion para os vídeos do produto')}</div>`},
- {n:'Eventos',k:['Marcar presença em mais de 5 eventos do setor em um ano.','Peças, comunicação e fornecedores, de ponta a ponta.','1.931 leads, 20 oportunidades e uma venda de R$ 40 mil.'],
-  html:`<div class="evs"><span>Abrafac</span><span>InfraFM</span><span>SP Innovation Week</span><span>SP2B</span><span>HSM+</span><span>Mentes em Movimento</span></div><div class="g">${card(img('hsm.jpg','Post para o HSM+ 2026'),'Post para o HSM+ 2026','Anúncio da participação com parceiros')}${card(img('banner-mentes.jpg','Banner Mentes de Facilities'),'Banner Mentes de Facilities','Boas-vindas da visita técnica, 90 × 120 cm')}</div>`},
- {n:'E-mails e motion',k:['Fazer os clientes usarem os recursos novos do produto.','E-mails com motions curtos mostrando cada recurso. Toque para ver.','42% de abertura e cerca de 1 mil views por motion.'],
-  html:`<div class="g">${card(img('email-release.jpg','E-mail de novidades'),'E-mail de novidades','Recursos novos explicados passo a passo')}${card(vid('motion-chamado-espera',0,1),'Chamado em espera','Pausa do SLA com motivo')}${card(vid('motion-checkin-qr',0,1),'Check-in por QR Code','Reserva confirmada pelo app')}${card(vid('motion-observacoes',0,1),'Observações operacionais','Novo campo na tela do chamado')}</div>`},
- {n:'Apresentações',k:['Reposicionar a empresa como um ecossistema de 5 soluções.','3 apresentações estratégicas, em português, inglês e espanhol.','Viraram a base das propostas do time comercial.'],
-  html:`<div class="lks"><a class="lk" href="https://www.canva.com/d/mZa3FJD9Z5RZyYI"><div><b>Workplace OS</b><span>Apresentação comercial · 25 slides</span></div><i>→</i></a><a class="lk" href="https://www.canva.com/d/pC4R6kKy6WKKjJj"><div><b>Mentes em Movimento #02</b><span>Evento para gestores de facilities · 31 slides</span></div><i>→</i></a></div>`}
+const web=m=>`<div class="fr-web"><div class="bar"><i></i><i></i><i></i></div>${m}</div>`;
+const V=(f,p)=>`<video src="assets/${esc(f)}.mp4" poster="assets/${esc(p||f)}.jpg" muted loop playsinline preload="metadata"></video>`;
+const I=(f,a)=>`<img src="assets/${esc(f)}" alt="${esc(a)}" loading="lazy">`;
+const C=[
+ {n:'MCP',tag:'Lançamento · 2026',t:'MCP da WiseOffices',bg:'lil',
+  ctx:'A WiseOffices lançou uma integração que conecta a plataforma a assistentes de IA. Era preciso mostrar o valor para gestores de facilities, sem entrar em termos técnicos.',
+  k:['Explicar uma integração com IA para quem não é técnico.','Conceito, roteiro e layout do vídeo de lançamento, pensados desde o começo.','Lançamento em dezembro de 2026.'],
+  sk:['Lançamento','Roteiro','Vídeo vertical','Redes sociais'],
+  s:[['Vídeo de lançamento',`<div class="fr-phone">${V('mcp','mcp-poster')}</div>`]]},
+ {n:'WiseTicket',tag:'Lançamento · 2026',t:'Lançamento do WiseTicket',bg:'aq',
+  ctx:'Novo produto da WiseOffices para abrir chamados de manutenção por QR Code ou pelo app. Ele precisava chegar ao mercado com uma identidade própria.',
+  k:['Apresentar um produto novo para clientes e para o time comercial.','Apresentações, e-mails, landing pages e a vinheta animada, do roteiro à produção.','Comunicação completa de lançamento, usada em vendas e na base de clientes.'],
+  sk:['Go-to-market','Motion','E-mail marketing','Landing page'],
+  s:[['Apresentação',web(I('slide-wos-4.jpg','Slide do WiseTicket'))],['Vinheta',`<div class="fr-plain">${V('vinheta-wiseticket')}</div>`]]},
+ {n:'E-mails e motion',tag:'Relacionamento com clientes',t:'Novidades do produto',bg:'lil',badge:'<b>42%</b> de abertura',
+  ctx:'A cada atualização do produto, os clientes recebem um e-mail com as novidades. Em vez de textos longos, cada recurso aparece num motion curto.',
+  k:['Fazer os clientes conhecerem e usarem os recursos novos.','E-mails com motions curtos mostrando cada recurso funcionando.','42% de abertura e cerca de 1 mil visualizações por motion.'],
+  sk:['E-mail marketing','Motion','RD Station','Customer marketing'],
+  s:[['E-mail',`<div class="fr-mail"><div class="hd"><b>Novidades do WiseTicket</b>WiseOffices · para clientes</div>${I('email-release.jpg','E-mail de novidades')}</div>`],['Chamado em espera',web(V('motion-chamado-espera'))],['Check-in por QR',web(V('motion-checkin-qr'))],['Observações',web(V('motion-observacoes'))]]},
+ {n:'Eventos',tag:'Eventos · 2026',t:'Eventos corporativos',bg:'aq',badge:'<b>1.931</b> leads',
+  ctx:'Em 2026 a WiseOffices participou de feiras do mercado de facilities, como Abrafac, InfraFM, SP Innovation Week, SP2B e HSM+, e organizou o próprio encontro, o Mentes em Movimento.',
+  k:['Marcar presença em mais de 5 eventos do setor em um ano.','Peças, convites, banners, apresentações e acompanhamento de fornecedores.','1.931 leads, 20 oportunidades e uma venda de R$ 40 mil.'],
+  sk:['Eventos B2B','Fornecedores','Peças gráficas','Geração de leads'],
+  s:[['Post HSM+',`<div class="fr-plain">${I('hsm.jpg','Post para o HSM+ 2026')}</div>`],['Banner',`<div class="fr-plain" style="max-width:300px">${I('banner-mentes.jpg','Banner Mentes de Facilities')}</div>`],['Mentes em Movimento',web(I('slide-mm-1.jpg','Capa da apresentação do evento'))]]},
+ {n:'Vídeo institucional',tag:'Vídeo · 2026',t:'Um dia no escritório',bg:'lil',
+  ctx:'Vídeo que acompanha a rotina de um gestor num prédio corporativo da Faria Lima, usando a WiseOffices do começo ao fim do dia.',
+  k:['Mostrar o produto em uso real, sem cara de tutorial.','Roteiro do vídeo, cena a cena.','Vídeo institucional em 16:9 para site, eventos e redes.'],
+  sk:['Roteiro','Vídeo institucional','Storytelling'],
+  s:[['Capa do vídeo',web(I('um-dia-capa.jpg','Capa do vídeo Um dia no escritório'))]]},
+ {n:'Apresentações',tag:'Narrativa de marca',t:'Apresentações estratégicas',bg:'aq',
+  ctx:'A empresa passou a vender um ecossistema de 5 soluções e precisava de uma nova narrativa para diretoria, time comercial e clientes.',
+  k:['Reposicionar a empresa como um ecossistema de 5 soluções.','3 apresentações estratégicas, em português, inglês e espanhol.','Viraram a base das propostas do time comercial.'],
+  sk:['PowerPoint','Canva','Storytelling','PT · EN · ES'],
+  link:['https://www.canva.com/d/mZa3FJD9Z5RZyYI','Ver apresentação completa'],
+  s:[['Workplace OS',web(I('slide-wos-1.jpg','Slide Workplace OS'))],['Plataforma',web(I('slide-wos-2.jpg','Slide plataforma modular'))],['Segurança',web(I('slide-wos-3.jpg','Slide homologação de TI'))],['Evento',web(I('slide-mm-3.jpg','Slide do evento Mentes em Movimento'))],['Dados',web(I('slide-mm-4.jpg','Slide de gestão de energia'))]]},
+{n:'Projeto pessoal',tag:'Projeto pessoal',t:'Eleva Papelaria Criativa',bg:'aq',
+  ctx:'A Eleva é o meu negócio de papelaria personalizada para festas e comemorações. Nele, aplico na prática o que faço no marketing: marca, catálogo e atendimento.',
+  k:['Apresentar produtos personalizados de forma clara e encantadora.','Catálogo com identidade própria, organizado por tipo de produto.','Catálogo 2026 pronto para o atendimento pelo WhatsApp.'],
+  sk:['Empreendedorismo','Identidade visual','Catálogo','Vendas'],
+  s:[['Capa',`<div class="fr-plain" style="max-width:340px">${I('eleva-capa.jpg','Capa do catálogo Eleva')}</div>`],['Produtos',`<div class="fr-plain" style="max-width:340px">${I('eleva-festa.jpg','Página de produtos do catálogo Eleva')}</div>`]]}
 ];
-const kh=k=>`<div class="kase"><div><small>Desafio</small>${esc(k[0])}</div><div><small>O que eu fiz</small>${esc(k[1])}</div><div class="r"><small>Resultado</small>${esc(k[2])}</div></div>`;
-const sub=document.getElementById('sub'),panes=document.getElementById('panes');
-sub.innerHTML=P.map((p,i)=>`<button role="tab" data-i="${i}">${esc(p.n)}</button>`).join('');
-panes.innerHTML=P.map(p=>`<div class="pane">${kh(p.k)}${p.html}</div>`).join('');
-const play=()=>document.querySelectorAll('video:not([data-still])').forEach(v=>{if(v.offsetParent!==null){const pr=v.play();pr&&pr.catch(()=>{})}else v.pause()});
-const showSub=i=>{[...sub.children].forEach((b,k)=>{b.classList.toggle('on',k===i);b.setAttribute('aria-selected',k===i)});[...panes.children].forEach((p,k)=>p.classList.toggle('on',k===i));play()};
+const sub=document.getElementById('sub'),box=document.getElementById('case');
+sub.innerHTML=C.map((c,i)=>`<button role="tab" data-i="${i}">${esc(c.n)}</button>`).join('');
+const play=()=>document.querySelectorAll('video').forEach(v=>{if(v.offsetParent!==null){const pr=v.play();pr&&pr.catch(()=>{})}else v.pause()});
+let ci=0;
+const showSlide=k=>{box.querySelectorAll('.slide').forEach((el,j)=>el.classList.toggle('on',j===k));box.querySelectorAll('.dots button').forEach((el,j)=>el.classList.toggle('on',j===k));play()};
+const showSub=i=>{ci=(i+C.length)%C.length;const c=C[ci];
+ [...sub.children].forEach((b,k)=>{b.classList.toggle('on',k===ci);b.setAttribute('aria-selected',k===ci)});
+ box.innerHTML=`<div class="cs"><div><div class="stage ${c.bg}">${c.badge?`<span class="badge">${c.badge}</span>`:''}<div class="slides">${c.s.map(x=>`<div class="slide">${x[1]}</div>`).join('')}</div></div>${c.s.length>1?`<div class="dots">${c.s.map((x,j)=>`<button data-k="${j}">${esc(x[0])}</button>`).join('')}</div>`:''}</div>
+ <div class="tx"><small class="k">Case ${ci+1} de ${C.length} · ${esc(c.tag)}</small><h3>${esc(c.t)}</h3><p class="ctx">${esc(c.ctx)}</p>
+ <div class="rows"><div><small>Desafio</small>${esc(c.k[0])}</div><div><small>O que eu fiz</small>${esc(c.k[1])}</div><div class="r"><small>Resultado</small>${esc(c.k[2])}</div></div>
+ <div class="sk2">${c.sk.map(x=>`<span>${esc(x)}</span>`).join('')}</div>${c.link?`<a class="more" href="${esc(c.link[0])}">${esc(c.link[1])} →</a>`:''}</div></div>`;
+ showSlide(0)};
+box.addEventListener('click',e=>{const d=e.target.closest('.dots button');if(d)showSlide(+d.dataset.k)});
 sub.addEventListener('click',e=>{const b=e.target.closest('button');if(b)showSub(+b.dataset.i)});
+document.getElementById('cp').onclick=()=>showSub(ci-1);
+document.getElementById('cn').onclick=()=>showSub(ci+1);
 const words=['campanhas','eventos','lançamentos','conteúdos'];let wi=0;const rot=document.getElementById('rot');
 if(!matchMedia('(prefers-reduced-motion:reduce)').matches)setInterval(()=>{wi=(wi+1)%words.length;rot.innerHTML='<span class="rot">'+words[wi]+'</span>'},2600);
 const ev=['Abrafac','InfraFM','SP Innovation Week','SP2B','HSM+','Mentes em Movimento','WiseTicket','MCP WiseOffices'];
